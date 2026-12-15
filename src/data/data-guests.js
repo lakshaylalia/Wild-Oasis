@@ -1,217 +1,75 @@
-// Search for: 'jo', 'fa', 'mar', 'emm', 'ah'
 
-export const guests = [
-  {
-    // id: 1000,
-    fullName: 'Jonas Schmedtmann',
-    email: 'hello@jonas.io',
-    nationality: 'Portugal',
-    nationalID: '3525436345',
-    countryFlag: 'https://flagcdn.com/pt.svg',
-  },
-  {
-    fullName: 'Jonathan Smith',
-    email: 'johnsmith@test.eu',
-    nationality: 'Great Britain',
-    nationalID: '4534593454',
-    countryFlag: 'https://flagcdn.com/gb.svg',
-  },
-  {
-    fullName: 'Jonatan Johansson',
-    email: 'jonatan@example.com',
-    nationality: 'Finland',
-    nationalID: '9374074454',
-    countryFlag: 'https://flagcdn.com/fi.svg',
-  },
-  {
-    fullName: 'Jonas Mueller',
-    email: 'jonas@example.eu',
-    nationality: 'Germany',
-    nationalID: '1233212288',
-    countryFlag: 'https://flagcdn.com/de.svg',
-  },
-  {
-    fullName: 'Jonas Anderson',
-    email: 'anderson@example.com',
-    nationality: 'Bolivia (Plurinational State of)',
-    nationalID: '0988520146',
-    countryFlag: 'https://flagcdn.com/bo.svg',
-  },
-  {
-    fullName: 'Jonathan Williams',
-    email: 'jowi@gmail.com',
-    nationality: 'United States of America',
-    nationalID: '633678543',
-    countryFlag: 'https://flagcdn.com/us.svg',
-  },
-
-  // GPT
-  {
-    fullName: 'Emma Watson',
-    email: 'emma@gmail.com',
-    nationality: 'United Kingdom',
-    nationalID: '1234578901',
-    countryFlag: 'https://flagcdn.com/gb.svg',
-  },
-  {
-    fullName: 'Mohammed Ali',
-    email: 'mohammedali@yahoo.com',
-    nationality: 'Egypt',
-    nationalID: '987543210',
-    countryFlag: 'https://flagcdn.com/eg.svg',
-  },
-  {
-    fullName: 'Maria Rodriguez',
-    email: 'maria@gmail.com',
-    nationality: 'Spain',
-    nationalID: '1098765321',
-    countryFlag: 'https://flagcdn.com/es.svg',
-  },
-  {
-    fullName: 'Li Mei',
-    email: 'li.mei@hotmail.com',
-    nationality: 'China',
-    nationalID: '102934756',
-    countryFlag: 'https://flagcdn.com/cn.svg',
-  },
-  {
-    fullName: 'Khadija Ahmed',
-    email: 'khadija@gmail.com',
-    nationality: 'Sudan',
-    nationalID: '1023457890',
-    countryFlag: 'https://flagcdn.com/sd.svg',
-  },
-  {
-    fullName: 'Gabriel Silva',
-    email: 'gabriel@gmail.com',
-    nationality: 'Brazil',
-    nationalID: '109283465',
-    countryFlag: 'https://flagcdn.com/br.svg',
-  },
-  {
-    fullName: 'Maria Gomez',
-    email: 'maria@example.com',
-    nationality: 'Mexico',
-    nationalID: '108765421',
-    countryFlag: 'https://flagcdn.com/mx.svg',
-  },
-  {
-    fullName: 'Ahmed Hassan',
-    email: 'ahmed@gmail.com',
-    nationality: 'Egypt',
-    nationalID: '1077777777',
-    countryFlag: 'https://flagcdn.com/eg.svg',
-  },
-  {
-    fullName: 'John Doe',
-    email: 'johndoe@gmail.com',
-    nationality: 'United States',
-    nationalID: '3245908744',
-    countryFlag: 'https://flagcdn.com/us.svg',
-  },
-  {
-    fullName: 'Fatima Ahmed',
-    email: 'fatima@example.com',
-    nationality: 'Pakistan',
-    nationalID: '1089999363',
-    countryFlag: 'https://flagcdn.com/pk.svg',
-  },
-  {
-    fullName: 'David Smith',
-    email: 'david@gmail.com',
-    nationality: 'Australia',
-    nationalID: '44450960283',
-    countryFlag: 'https://flagcdn.com/au.svg',
-  },
-  {
-    fullName: 'Marie Dupont',
-    email: 'marie@gmail.com',
-    nationality: 'France',
-    nationalID: '06934233728',
-    countryFlag: 'https://flagcdn.com/fr.svg',
-  },
-  {
-    fullName: 'Ramesh Patel',
-    email: 'ramesh@gmail.com',
-    nationality: 'India',
-    nationalID: '9875412303',
-    countryFlag: 'https://flagcdn.com/in.svg',
-  },
-  {
-    fullName: 'Fatimah Al-Sayed',
-    email: 'fatimah@gmail.com',
-    nationality: 'Kuwait',
-    nationalID: '0123456789',
-    countryFlag: 'https://flagcdn.com/kw.svg',
-  },
-  {
-    fullName: 'Nina Williams',
-    email: 'nina@hotmail.com',
-    nationality: 'South Africa',
-    nationalID: '2345678901',
-    countryFlag: 'https://flagcdn.com/za.svg',
-  },
-  {
-    fullName: 'Taro Tanaka',
-    email: 'taro@gmail.com',
-    nationality: 'Japan',
-    nationalID: '3456789012',
-    countryFlag: 'https://flagcdn.com/jp.svg',
-  },
-  {
-    fullName: 'Abdul Rahman',
-    email: 'abdul@gmail.com',
-    nationality: 'Saudi Arabia',
-    nationalID: '4567890123',
-    countryFlag: 'https://flagcdn.com/sa.svg',
-  },
-  {
-    fullName: 'Julie Nguyen',
-    email: 'julie@gmail.com',
-    nationality: 'Vietnam',
-    nationalID: '5678901234',
-    countryFlag: 'https://flagcdn.com/vn.svg',
-  },
-  {
-    fullName: 'Sara Lee',
-    email: 'sara@gmail.com',
-    nationality: 'South Korea',
-    nationalID: '6789012345',
-    countryFlag: 'https://flagcdn.com/kr.svg',
-  },
-  {
-    fullName: 'Carlos Gomez',
-    email: 'carlos@yahoo.com',
-    nationality: 'Colombia',
-    nationalID: '7890123456',
-    countryFlag: 'https://flagcdn.com/co.svg',
-  },
-  {
-    fullName: 'Emma Brown',
-    email: 'emma@gmail.com',
-    nationality: 'Canada',
-    nationalID: '8901234567',
-    countryFlag: 'https://flagcdn.com/ca.svg',
-  },
-  {
-    fullName: 'Juan Hernandez',
-    email: 'juan@yahoo.com',
-    nationality: 'Argentina',
-    nationalID: '4343433333',
-    countryFlag: 'https://flagcdn.com/ar.svg',
-  },
-  {
-    fullName: 'Ibrahim Ahmed',
-    email: 'ibrahim@yahoo.com',
-    nationality: 'Nigeria',
-    nationalID: '2345678009',
-    countryFlag: 'https://flagcdn.com/ng.svg',
-  },
-  {
-    fullName: 'Mei Chen',
-    email: 'mei@gmail.com',
-    nationality: 'Taiwan',
-    nationalID: '3456117890',
-    countryFlag: 'https://flagcdn.com/tw.svg',
-  },
+const firstNames = [
+  'Jonas', 'Jonathan', 'Emma', 'Mohammed', 'Maria',
+  'Fatima', 'Ahmed', 'John', 'Marie', 'David',
+  'Ramesh', 'Khadija', 'Gabriel', 'Li', 'Nina',
+  'Carlos', 'Ibrahim', 'Sara', 'Taro', 'Abdul',
+  'Julie', 'James', 'Sophia', 'Michael', 'Olivia',
+  'William', 'Ava', 'Benjamin', 'Isabella', 'Lucas',
+  'Mia', 'Henry', 'Charlotte', 'Alexander', 'Amelia',
+  'Daniel', 'Harper', 'Matthew', 'Evelyn', 'Joseph',
+  'Grace', 'Ryan', 'Chloe', 'Thomas', 'Noah',
+  'Arjun', 'Priya', 'Rahul', 'Ananya', 'Fatimah'
 ];
+
+const lastNames = [
+  'Schmedtmann', 'Smith', 'Johansson', 'Mueller',
+  'Anderson', 'Williams', 'Rodriguez', 'Ali',
+  'Ahmed', 'Silva', 'Gomez', 'Hassan',
+  'Doe', 'Patel', 'Dupont', 'Brown',
+  'Tanaka', 'Rahman', 'Nguyen', 'Lee',
+  'Hernandez', 'Chen', 'Martin', 'Taylor',
+  'Wilson', 'Thomas', 'Garcia', 'Miller',
+  'Davis', 'Jackson'
+];
+
+const countries = [
+  { nationality: 'Portugal', code: 'pt' },
+  { nationality: 'Great Britain', code: 'gb' },
+  { nationality: 'Finland', code: 'fi' },
+  { nationality: 'Germany', code: 'de' },
+  { nationality: 'Bolivia', code: 'bo' },
+  { nationality: 'United States', code: 'us' },
+  { nationality: 'United Kingdom', code: 'gb' },
+  { nationality: 'Egypt', code: 'eg' },
+  { nationality: 'Spain', code: 'es' },
+  { nationality: 'China', code: 'cn' },
+  { nationality: 'Sudan', code: 'sd' },
+  { nationality: 'Brazil', code: 'br' },
+  { nationality: 'Mexico', code: 'mx' },
+  { nationality: 'Pakistan', code: 'pk' },
+  { nationality: 'Australia', code: 'au' },
+  { nationality: 'France', code: 'fr' },
+  { nationality: 'India', code: 'in' },
+  { nationality: 'Kuwait', code: 'kw' },
+  { nationality: 'South Africa', code: 'za' },
+  { nationality: 'Japan', code: 'jp' },
+  { nationality: 'Saudi Arabia', code: 'sa' },
+  { nationality: 'Vietnam', code: 'vn' },
+  { nationality: 'South Korea', code: 'kr' },
+  { nationality: 'Colombia', code: 'co' },
+  { nationality: 'Canada', code: 'ca' },
+  { nationality: 'Argentina', code: 'ar' },
+  { nationality: 'Nigeria', code: 'ng' },
+  { nationality: 'Taiwan', code: 'tw' },
+  { nationality: 'Italy', code: 'it' },
+  { nationality: 'Netherlands', code: 'nl' }
+];
+
+export const guests = Array.from({ length: 200 }, (_, i) => {
+  const firstName = firstNames[i % firstNames.length];
+  const lastName = lastNames[Math.floor(i / firstNames.length)];
+  const country = countries[i % countries.length];
+
+  return {
+    fullName: `${firstName} ${lastName}`,
+
+    email: `${firstName.toLowerCase()}.${lastName.toLowerCase()}${i + 1}@example.com`,
+
+    nationality: country.nationality,
+
+    nationalID: String(1000000000 + i * 1234567).padStart(10, '0'),
+
+    countryFlag: `https://flagcdn.com/${country.code}.svg`
+  };
+});
